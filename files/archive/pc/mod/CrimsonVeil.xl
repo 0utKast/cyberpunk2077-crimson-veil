@@ -1,8 +1,24 @@
 # Crimson Veil — ArchiveXL manifest (100% Base Game 2.x / 0 ep1)
 journal:
-  - crimson_veil\journal\crimson_veil.journal
+- crimson_veil\journal\crimson_veil.journal
 localization:
   onscreens:
     en-us: crimson_veil\localization\en-us.json
     es-es: crimson_veil\localization\es-es.json
     es-mx: crimson_veil\localization\es-es.json
+    de-de: crimson_veil\localization\en-us.json
+    fr-fr: crimson_veil\localization\en-us.json
+    pl-pl: crimson_veil\localization\en-us.json
+    pt-br: crimson_veil\localization\en-us.json
+    it-it: crimson_veil\localization\en-us.json
+    ru-ru: crimson_veil\localization\en-us.json
+    jp-jp: crimson_veil\localization\en-us.json
+    kr-kr: crimson_veil\localization\en-us.json
+    zh-cn: crimson_veil\localization\en-us.json
+    zh-tw: crimson_veil\localization\en-us.json
+    cz-cz: crimson_veil\localization\en-us.json
+    hu-hu: crimson_veil\localization\en-us.json
+    tr-tr: crimson_veil\localization\en-us.json
+    ar-ar: crimson_veil\localization\en-us.json
+    th-th: crimson_veil\localization\en-us.json
+    ua-ua: crimson_veil\localization\en-us.json
